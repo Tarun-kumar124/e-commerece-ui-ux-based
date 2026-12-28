@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Products | Mini Store{% endblock %}{% block content %}
+<section class="page-intro"><p class="eyebrow">OUR COLLECTION</p><h1>Products</h1><p>Choose an item and add it to your cart.</p></section>
+<div class="product-grid">{% for product in products %}<article class="product-card"><div class="product-art">{{ product.emoji }}</div><h3>{{ product.name }}</h3><p>{{ product.description }}</p><strong>₹{{ "{:,.0f}".format(product.price) }}</strong><form method="post" action="{{ url_for('add_to_cart', product_id=product.id) }}"><button class="button" type="submit">Add to cart</button></form></article>{% endfor %}</div>{% endblock %}

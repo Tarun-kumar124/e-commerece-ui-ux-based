@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Contact | Mini Store{% endblock %}{% block content %}
+<section class="page-intro"><p class="eyebrow">GET IN TOUCH</p><h1>Contact us</h1><p>Send a sample message using the form below.</p></section>
+<form class="contact-form" method="post"><label>Your name<input name="name" required placeholder="Enter your name"></label><label>Email address<input type="email" name="email" required placeholder="name@example.com"></label><label>Message<textarea name="message" rows="5" required placeholder="How can we help?"></textarea></label><button class="button" type="submit">Send message</button></form><p class="muted">Demo form only: messages are not saved or emailed.</p>{% endblock %}
